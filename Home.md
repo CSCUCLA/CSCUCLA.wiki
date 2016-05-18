@@ -13,7 +13,7 @@ Then clicking on "Fork." This gives you a fork called:
 ###Clone your fork into your CMSSW release:
 `cd $CMSSW_BASE/src`
 `git clone git@github.com:<username>/CSCUCLA `  
-`cd CSCUCLA'  
+`cd CSCUCLA`  
 `git remote add upstream https://github.com/CSCUCLA/CSCUCLA.git`  
 `scram b -j8`  
 ###Push your changes to your fork
