@@ -22,4 +22,4 @@ Then create a PR from github.com
 ###Pull your changes from your fork
 `git pull origin`  
 ###Pull changes from the main repository
-`git pull upstream`  
+`git pull upstream master`  
