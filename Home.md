@@ -23,3 +23,6 @@ Then create a PR from github.com
 `git pull origin`  
 ###Pull changes from the main repository
 `git pull upstream master`  
+
+## How to analyze the output
+Please see: <https://github.com/CSCUCLA/CSCUCLA/wiki/How-to-Analyze-CSC-and-GEM-tuples#setup-your-area>
