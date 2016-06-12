@@ -1,15 +1,15 @@
 ## Setup your area
-First download the repository (this does not have to be in a CMSSW area) 
-No need to `scram b`
-## Setup submodules
-`git submodule init` 
-`git submodule update` 
-`cd gem-light-dqm/gemtreewriter/` 
-`make` 
-`cd ../..` 
+First download the repository (this does not have to be in a CMSSW area)  
+No need to `scram b`  
+## Setup submodules 
+`git submodule init`   
+`git submodule update`   
+`cd gem-light-dqm/gemtreewriter/`   
+`make`   
+`cd ../..`   
 ##Setup library
-`cd GEMCSCTupleAnalysis/`
-`make`
+`cd GEMCSCTupleAnalysis/`  
+`make`  
 ##Setup work area
 Go to a work directory, for these instructions GEMLIBPATH is the full path to wherever you built "GEMCSCTupleAnalysis"
 Add the following to your rootlogon.C:
